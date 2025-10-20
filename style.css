@@ -1,0 +1,72 @@
+nav{
+    background-color: rgb(197, 199, 188);
+
+}
+
+body{
+    background-color: rgb(182, 174, 159);
+}
+
+
+footer {
+    display: block;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: antiquewhite;    
+}
+
+.LuzViMin {
+   display: flex;
+   width: 100%;
+   margin: 0;
+   padding: 0;
+}
+
+.Luzon {
+    flex: 1;
+    padding: 5px;
+    background-color: rgb(133, 123, 111);
+    text-align: justify;
+}
+
+.Vizayas {
+    flex: 1;
+    padding: 5px;
+    background-color: rgb(159, 130, 96);
+    text-align: justify;
+}
+
+.Mindanao {
+    flex: 1;
+    padding: 5px;
+    background-color: rgb(232, 185, 128);
+    text-align: justify;
+}
+
+.Calabarzon {
+    display: flex;  /* Turns the container into a flexbox → children line up in a row by default */
+    flex-wrap: wrap; /* Allows items to automatically move to the next line when there’s no more space */
+}
+
+/* Styling for each box (the child elements inside .parent) */
+.Cavite, .Laguna, .Batangas, .Rizal, .Quezon {
+    flex: 1 0 33%;   /* 
+                          flex-grow: 1 → allows boxes to grow equally to fill space
+                          flex-shrink: 0 → prevents boxes from shrinking smaller than their width
+                          flex-basis: 33% → each box starts with 33% of the parent’s width (3 columns)
+                        */
+    background-color: aqua;
+    box-sizing: border-box; /* Includes padding and borders inside the total width (prevents layout issues) */
+    text-align: center;
+    padding: 10px;
+    border: 2px solid rgb(179, 159, 159);
+    height: 300px;
+    width: auto;
+    overflow-y: scroll;                        /*overflow-y: scroll; if I want to add vertical scroll bar  */
+}
+
+.Cavite img, .Laguna img, .Batangas img, .Rizal img, .Quezon img {
+    height: 100px;
+    width: 150px;
+}
+
